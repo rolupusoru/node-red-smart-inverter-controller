@@ -1,0 +1,501 @@
+{
+  "node_type_counts": {
+    "tab": 1,
+    "poll-state": 26,
+    "join": 2,
+    "function": 17,
+    "api-call-service": 4,
+    "file": 2,
+    "exec": 1,
+    "debug": 4,
+    "delay": 1,
+    "link in": 1,
+    "server": 1,
+    "global-config": 1
+  },
+  "function_nodes": [
+    {
+      "id": "6fb051f20c28cdfb",
+      "name": "Smart Export Control",
+      "file": "src/node-red/functions/smart-export-control.js",
+      "outputs": 2,
+      "wires": [
+        [
+          "1b9e0a3f24d0b9df"
+        ],
+        [
+          "11cd09fe8a9e1c76",
+          "f4a2f3985f546539"
+        ]
+      ],
+      "func_sha256": "2f650e1aa16c36fc"
+    },
+    {
+      "id": "b0ebd6879ffacd22",
+      "name": "Grid Sensor Collector",
+      "file": "src/node-red/functions/grid-sensor-collector.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "373a995f633dc954"
+        ]
+      ],
+      "func_sha256": "d696a969abef02dd"
+    },
+    {
+      "id": "88442d163bf4fd4c",
+      "name": "Battery Sensor Collector",
+      "file": "src/node-red/functions/battery-sensor-collector.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "373a995f633dc954"
+        ]
+      ],
+      "func_sha256": "cc865f5083fc6c9b"
+    },
+    {
+      "id": "79bade60f196f8c1",
+      "name": "Solcast Sensor Collector",
+      "file": "src/node-red/functions/solcast-sensor-collector.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "373a995f633dc954"
+        ]
+      ],
+      "func_sha256": "75a65b6dfde49124"
+    },
+    {
+      "id": "d8ec83da0637b466",
+      "name": "PV Sensor Collector",
+      "file": "src/node-red/functions/pv-sensor-collector.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "373a995f633dc954"
+        ]
+      ],
+      "func_sha256": "dc5cf5f63cdc3c7c"
+    },
+    {
+      "id": "5eab9f762986414e",
+      "name": "Sun Sensor Collector",
+      "file": "src/node-red/functions/sun-sensor-collector.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "373a995f633dc954"
+        ]
+      ],
+      "func_sha256": "2f02eb23ecf4bf3f"
+    },
+    {
+      "id": "030ffcce2ddf653b",
+      "name": "System Workmode Controller",
+      "file": "src/node-red/functions/system-workmode-controller.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "ec1a792f2c57129a"
+        ]
+      ],
+      "func_sha256": "44c35f8b9b9577c9"
+    },
+    {
+      "id": "56c651442f70c374",
+      "name": "Load Sensor Collector",
+      "file": "src/node-red/functions/load-sensor-collector.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "373a995f633dc954"
+        ]
+      ],
+      "func_sha256": "db04ccfe6cd73cf5"
+    },
+    {
+      "id": "1a8e04fe6609d0e6",
+      "name": "Inverter Sensor Collector",
+      "file": "src/node-red/functions/inverter-sensor-collector.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "373a995f633dc954"
+        ]
+      ],
+      "func_sha256": "2fa752b1d8b24751"
+    },
+    {
+      "id": "11cd09fe8a9e1c76",
+      "name": "Telemetry Data Storage",
+      "file": "src/node-red/functions/telemetry-data-storage.js",
+      "outputs": 3,
+      "wires": [
+        [
+          "2fd94c1574dbfcb9"
+        ],
+        [
+          "1b9dcbe2fcbe8400"
+        ],
+        [
+          "d8bf8f57b76c29f3"
+        ]
+      ],
+      "func_sha256": "61c2a1f0983cb4c5"
+    },
+    {
+      "id": "99f64309e28d8ed7",
+      "name": "Grid Voltage Monitor",
+      "file": "src/node-red/functions/grid-voltage-monitor.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "d6640c6d7ff85005"
+        ]
+      ],
+      "func_sha256": "42366981bb2ea5a8"
+    },
+    {
+      "id": "68ee5efe1e049c24",
+      "name": "Forecast Analysis",
+      "file": "src/node-red/functions/forecast-analysis.js",
+      "outputs": 2,
+      "wires": [
+        [
+          "d6640c6d7ff85005"
+        ],
+        [
+          "94951701340efd0e",
+          "8aba74a02cc38512"
+        ]
+      ],
+      "func_sha256": "d2179647ec4ce86e"
+    },
+    {
+      "id": "94951701340efd0e",
+      "name": "Battery Scheduling",
+      "file": "src/node-red/functions/battery-scheduling.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "d6640c6d7ff85005"
+        ]
+      ],
+      "func_sha256": "eeb973adfe6dcd0f"
+    },
+    {
+      "id": "9e1a8f4664e1e7d5",
+      "name": "Waste Tracking",
+      "file": "src/node-red/functions/waste-tracking.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "d6640c6d7ff85005"
+        ]
+      ],
+      "func_sha256": "24c3a1ddd13a5709"
+    },
+    {
+      "id": "2c4482b025ef4cd4",
+      "name": "Export Analysis",
+      "file": "src/node-red/functions/export-analysis.js",
+      "outputs": 1,
+      "wires": [
+        [
+          "d6640c6d7ff85005"
+        ]
+      ],
+      "func_sha256": "71d6c80301d2744c"
+    },
+    {
+      "id": "3a3d0e3b46364a66",
+      "name": "Solar Power Governor",
+      "file": "src/node-red/functions/solar-power-governor.js",
+      "outputs": 2,
+      "wires": [
+        [
+          "6fb6c6ca632076ca"
+        ],
+        [
+          "ebc01ef4cc8c384d"
+        ]
+      ],
+      "func_sha256": "01ba4719c80b6fe9"
+    },
+    {
+      "id": "ebc01ef4cc8c384d",
+      "name": "Telemetry Data Storage",
+      "file": "src/node-red/functions/telemetry-data-storage-2.js",
+      "outputs": 3,
+      "wires": [
+        [],
+        [],
+        []
+      ],
+      "func_sha256": "61c2a1f0983cb4c5"
+    }
+  ],
+  "polled_entities": [
+    {
+      "id": "6e55e97e8843827c",
+      "entity_id": "sensor.solcast_pv_forecast_forecast_today",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "79bade60f196f8c1"
+        ]
+      ]
+    },
+    {
+      "id": "4de86dfa937df08f",
+      "entity_id": "sensor.deye_battery_capacity",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "88442d163bf4fd4c"
+        ]
+      ]
+    },
+    {
+      "id": "29d742aa647b0d11",
+      "entity_id": "sensor.deye_today_battery_charge",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "88442d163bf4fd4c"
+        ]
+      ]
+    },
+    {
+      "id": "a34ead82b1290ae0",
+      "entity_id": "sensor.deye_battery",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "88442d163bf4fd4c"
+        ]
+      ]
+    },
+    {
+      "id": "7cc5cd286c65bb8e",
+      "entity_id": "sensor.deye_today_production",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "d8ec83da0637b466"
+        ]
+      ]
+    },
+    {
+      "id": "49f0769c40c7e811",
+      "entity_id": "sensor.solcast_pv_forecast_forecast_remaining_today",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "79bade60f196f8c1"
+        ]
+      ]
+    },
+    {
+      "id": "fb45e290504b9685",
+      "entity_id": "sensor.deye_grid_l1_voltage",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "b0ebd6879ffacd22"
+        ]
+      ]
+    },
+    {
+      "id": "f783bf2369dd33ba",
+      "entity_id": "sensor.deye_grid_l1_power",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "b0ebd6879ffacd22"
+        ]
+      ]
+    },
+    {
+      "id": "926022c7c8d51928",
+      "entity_id": "sensor.deye_battery_power",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "88442d163bf4fd4c"
+        ]
+      ]
+    },
+    {
+      "id": "23c2c30365ecc361",
+      "entity_id": "sensor.deye_battery_voltage",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "88442d163bf4fd4c"
+        ]
+      ]
+    },
+    {
+      "id": "db38c93fad640cc3",
+      "entity_id": "sensor.deye_battery_current",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "88442d163bf4fd4c"
+        ]
+      ]
+    },
+    {
+      "id": "be26478298b694c0",
+      "entity_id": "sensor.deye_pv_power",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "d8ec83da0637b466"
+        ]
+      ]
+    },
+    {
+      "id": "0dc5c09d99dc040e",
+      "entity_id": "binary_sensor.deye_grid",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "b0ebd6879ffacd22"
+        ]
+      ]
+    },
+    {
+      "id": "82de85b33733c69d",
+      "entity_id": "sensor.sun_next_setting",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "5eab9f762986414e"
+        ]
+      ]
+    },
+    {
+      "id": "24f64479bc45abf0",
+      "entity_id": "sensor.sun_next_rising",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "5eab9f762986414e"
+        ]
+      ]
+    },
+    {
+      "id": "56f8515c5525e8b8",
+      "entity_id": "number.deye_battery_max_charging_current",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "88442d163bf4fd4c"
+        ]
+      ]
+    },
+    {
+      "id": "7dccd79f3533bb15",
+      "entity_id": "sensor.solcast_pv_forecast_power_in_30_minutes",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "79bade60f196f8c1"
+        ]
+      ]
+    },
+    {
+      "id": "df62d5e8f951973a",
+      "entity_id": "sensor.solcast_pv_forecast_power_in_1_hour",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "79bade60f196f8c1"
+        ]
+      ]
+    },
+    {
+      "id": "2acee81739013d64",
+      "entity_id": "sensor.deye_grid_l1_current",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "b0ebd6879ffacd22"
+        ]
+      ]
+    },
+    {
+      "id": "7cf5dc9548e7911c",
+      "entity_id": "sensor.solcast_pv_forecast_forecast_tomorrow",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "79bade60f196f8c1"
+        ]
+      ]
+    },
+    {
+      "id": "136ca1d2d5e41c44",
+      "entity_id": "sensor.deye_load_l1_power",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "56c651442f70c374"
+        ]
+      ]
+    },
+    {
+      "id": "adbcad76342e338d",
+      "entity_id": "sensor.deye_today_energy_export",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "b0ebd6879ffacd22"
+        ]
+      ]
+    },
+    {
+      "id": "429d9c98721cc699",
+      "entity_id": "sensor.deye_today_energy_import",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "b0ebd6879ffacd22"
+        ]
+      ]
+    },
+    {
+      "id": "c0aca34935950e3a",
+      "entity_id": "number.deye_export_surplus_power",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "1a8e04fe6609d0e6"
+        ]
+      ]
+    },
+    {
+      "id": "3f5034a1e9833e9c",
+      "entity_id": "select.deye_work_mode",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "1a8e04fe6609d0e6"
+        ]
+      ]
+    },
+    {
+      "id": "01d40416315a5c85",
+      "entity_id": "sensor.deye_today_load_consumption",
+      "update_interval": "5 seconds",
+      "wires": [
+        [
+          "56c651442f70c374"
+        ]
+      ]
+    }
+  ]
+}

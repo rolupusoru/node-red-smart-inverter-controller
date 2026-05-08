@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "extract:functions": "python3 tools/extract-functions.py",
+    "sync:functions": "python3 tools/sync-functions.py",
+    "test": "python3 tools/validate-flow.py"
+  },
+  "devDependencies": {},
+  "private": true
+}

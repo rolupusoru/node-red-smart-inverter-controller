@@ -1,0 +1,223 @@
+[
+  {
+    "id": "6fb051f20c28cdfb",
+    "name": "Smart Export Control",
+    "file": "src/node-red/functions/smart-export-control.js",
+    "outputs": 2,
+    "wires": [
+      [
+        "1b9e0a3f24d0b9df"
+      ],
+      [
+        "11cd09fe8a9e1c76",
+        "f4a2f3985f546539"
+      ]
+    ],
+    "func_sha256": "2f650e1aa16c36fc"
+  },
+  {
+    "id": "b0ebd6879ffacd22",
+    "name": "Grid Sensor Collector",
+    "file": "src/node-red/functions/grid-sensor-collector.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "373a995f633dc954"
+      ]
+    ],
+    "func_sha256": "d696a969abef02dd"
+  },
+  {
+    "id": "88442d163bf4fd4c",
+    "name": "Battery Sensor Collector",
+    "file": "src/node-red/functions/battery-sensor-collector.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "373a995f633dc954"
+      ]
+    ],
+    "func_sha256": "cc865f5083fc6c9b"
+  },
+  {
+    "id": "79bade60f196f8c1",
+    "name": "Solcast Sensor Collector",
+    "file": "src/node-red/functions/solcast-sensor-collector.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "373a995f633dc954"
+      ]
+    ],
+    "func_sha256": "75a65b6dfde49124"
+  },
+  {
+    "id": "d8ec83da0637b466",
+    "name": "PV Sensor Collector",
+    "file": "src/node-red/functions/pv-sensor-collector.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "373a995f633dc954"
+      ]
+    ],
+    "func_sha256": "dc5cf5f63cdc3c7c"
+  },
+  {
+    "id": "5eab9f762986414e",
+    "name": "Sun Sensor Collector",
+    "file": "src/node-red/functions/sun-sensor-collector.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "373a995f633dc954"
+      ]
+    ],
+    "func_sha256": "2f02eb23ecf4bf3f"
+  },
+  {
+    "id": "030ffcce2ddf653b",
+    "name": "System Workmode Controller",
+    "file": "src/node-red/functions/system-workmode-controller.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "ec1a792f2c57129a"
+      ]
+    ],
+    "func_sha256": "44c35f8b9b9577c9"
+  },
+  {
+    "id": "56c651442f70c374",
+    "name": "Load Sensor Collector",
+    "file": "src/node-red/functions/load-sensor-collector.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "373a995f633dc954"
+      ]
+    ],
+    "func_sha256": "db04ccfe6cd73cf5"
+  },
+  {
+    "id": "1a8e04fe6609d0e6",
+    "name": "Inverter Sensor Collector",
+    "file": "src/node-red/functions/inverter-sensor-collector.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "373a995f633dc954"
+      ]
+    ],
+    "func_sha256": "2fa752b1d8b24751"
+  },
+  {
+    "id": "11cd09fe8a9e1c76",
+    "name": "Telemetry Data Storage",
+    "file": "src/node-red/functions/telemetry-data-storage.js",
+    "outputs": 3,
+    "wires": [
+      [
+        "2fd94c1574dbfcb9"
+      ],
+      [
+        "1b9dcbe2fcbe8400"
+      ],
+      [
+        "d8bf8f57b76c29f3"
+      ]
+    ],
+    "func_sha256": "61c2a1f0983cb4c5"
+  },
+  {
+    "id": "99f64309e28d8ed7",
+    "name": "Grid Voltage Monitor",
+    "file": "src/node-red/functions/grid-voltage-monitor.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "d6640c6d7ff85005"
+      ]
+    ],
+    "func_sha256": "42366981bb2ea5a8"
+  },
+  {
+    "id": "68ee5efe1e049c24",
+    "name": "Forecast Analysis",
+    "file": "src/node-red/functions/forecast-analysis.js",
+    "outputs": 2,
+    "wires": [
+      [
+        "d6640c6d7ff85005"
+      ],
+      [
+        "94951701340efd0e",
+        "8aba74a02cc38512"
+      ]
+    ],
+    "func_sha256": "d2179647ec4ce86e"
+  },
+  {
+    "id": "94951701340efd0e",
+    "name": "Battery Scheduling",
+    "file": "src/node-red/functions/battery-scheduling.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "d6640c6d7ff85005"
+      ]
+    ],
+    "func_sha256": "eeb973adfe6dcd0f"
+  },
+  {
+    "id": "9e1a8f4664e1e7d5",
+    "name": "Waste Tracking",
+    "file": "src/node-red/functions/waste-tracking.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "d6640c6d7ff85005"
+      ]
+    ],
+    "func_sha256": "24c3a1ddd13a5709"
+  },
+  {
+    "id": "2c4482b025ef4cd4",
+    "name": "Export Analysis",
+    "file": "src/node-red/functions/export-analysis.js",
+    "outputs": 1,
+    "wires": [
+      [
+        "d6640c6d7ff85005"
+      ]
+    ],
+    "func_sha256": "71d6c80301d2744c"
+  },
+  {
+    "id": "3a3d0e3b46364a66",
+    "name": "Solar Power Governor",
+    "file": "src/node-red/functions/solar-power-governor.js",
+    "outputs": 2,
+    "wires": [
+      [
+        "6fb6c6ca632076ca"
+      ],
+      [
+        "ebc01ef4cc8c384d"
+      ]
+    ],
+    "func_sha256": "01ba4719c80b6fe9"
+  },
+  {
+    "id": "ebc01ef4cc8c384d",
+    "name": "Telemetry Data Storage",
+    "file": "src/node-red/functions/telemetry-data-storage-2.js",
+    "outputs": 3,
+    "wires": [
+      [],
+      [],
+      []
+    ],
+    "func_sha256": "61c2a1f0983cb4c5"
+  }
+]
